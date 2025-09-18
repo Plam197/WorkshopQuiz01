@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        justify-content: center;
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: 60px 220px 220px 120px 150px;
+        grid-template-areas:
+          "item-1 item-1 item-1 "
+          "item-2 item-2 item-2 "
+          "item-3 item-4 item-4 "
+          "item-3 item-5 item-5 "
+          "item-3 item-6 item-7 "; 
+      }
+      #item-1 {
+        grid-area: item-1;
+      }
+      #item-2 {
+        grid-area: item-2;
+      }
+      #item-3 {
+        grid-area: item-3;
+      }
+      #item-4 {
+        grid-area: item-4;
+      }
+      #item-5 {
+        grid-area: item-5;
+      }
+      #item-6 {
+        grid-area: item-6;
+      }
+      #item-7 {
+        grid-area: item-7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="iot" style="background-color: rgb(99, 175, 84)" id="item-1"></div>
+      <div class="iot" style="background-color: rgb(255, 166, 0)" id="item-2"></div>
+      <div class="iot" style="background-color: rgb(0, 217, 255)" id="item-3"></div>
+      <div class="iot" style="background-color: rgb(235, 95, 200)" id="item-4"></div>
+      <div class="iot" style="background-color: rgb(255, 0, 0)" id="item-5"></div>
+      <div class="iot" style="background-color: rgb(25, 0, 255)" id="item-6"></div>
+      <div class="iot" style="background-color: rgb(1, 99, 58)" id="item-7"></div>
+    </div>
+  </body>
+</html>
